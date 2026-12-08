@@ -56,12 +56,12 @@ based). Every post routes to a service and the Book a Session CTA.
 | 2026-11-18 | Small-group vs 1-on-1 coaching: which is right for your player? | small-group-vs-1-on-1-coaching | Senior Performance | Contact |
 | 2026-11-25 | Getting scouted: what selectors actually look for | getting-scouted-what-selectors-look-for | Senior Performance | Senior Refinement |
 | 2026-12-02 | How to stay sharp during the off-season without overdoing it | how-to-stay-sharp-off-season | Conditioning & Fitness | Off-Season Conditioning |
+| 2026-12-09 | What a football warm-up should actually achieve | what-a-football-warm-up-should-actually-achieve | Skills & Drills | Senior Refinement |
 
 ## Topic backlog (pick the top unstarted one each week)
 
 | # | Working title | Category | Target search intent | Routes to |
 |---|---------------|----------|----------------------|-----------|
-| 5 | What a Football Warm-Up Should Actually Achieve | Skills & Drills | "football warm up routine" | Senior Refinement |
 | 6 | Reading the Game: How to Improve Your Football IQ | Senior Performance | "improve football iq decision making" | Senior Refinement |
 | 7 | Preseason vs Off-Season Training: What's the Difference? | Conditioning & Fitness | "preseason training soccer" | Off-Season Conditioning |
 | 8 | How to Choose the Right Football Program for Your Child | Junior Development | "football coaching for kids melbourne" | Junior Prep |
