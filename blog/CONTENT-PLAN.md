@@ -58,12 +58,12 @@ based). Every post routes to a service and the Book a Session CTA.
 | 2026-12-02 | How to stay sharp during the off-season without overdoing it | how-to-stay-sharp-off-season | Conditioning & Fitness | Off-Season Conditioning |
 | 2026-12-09 | What a football warm-up should actually achieve | what-a-football-warm-up-should-actually-achieve | Skills & Drills | Senior Refinement |
 | 2026-12-16 | Reading the game: how to improve your football IQ | reading-the-game-football-iq | Senior Performance | Senior Refinement |
+| 2026-12-23 | Preseason vs off-season training: what's the difference? | preseason-vs-off-season-training-difference | Conditioning & Fitness | Off-Season Conditioning |
 
 ## Topic backlog (pick the top unstarted one each week)
 
 | # | Working title | Category | Target search intent | Routes to |
 |---|---------------|----------|----------------------|-----------|
-| 7 | Preseason vs Off-Season Training: What's the Difference? | Conditioning & Fitness | "preseason training soccer" | Off-Season Conditioning |
 | 8 | How to Choose the Right Football Program for Your Child | Junior Development | "football coaching for kids melbourne" | Junior Prep |
 | 9 | Five Signs Your Football Training Isn't Working | Senior Performance | "why am i not improving at football" | Senior Refinement |
 | 10 | How to Set Goals for the Football Season Ahead | Junior Development | "football season goals young players" | Junior Prep |
