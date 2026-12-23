@@ -604,6 +604,8 @@ figure { margin: 0; }
 
 /* Membership plan */
 .plan { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 5rem); margin: 0 var(--m); padding: clamp(22px, 2.6vw, 40px); border: 1px solid var(--line); border-radius: var(--radius); }
+.plan + .plan { margin-top: clamp(16px, 1.8vw, 28px); }
+.head-sub { margin-top: clamp(56px, 7vw, 120px); }
 .plan-price { margin-top: 18px; font-size: var(--display); font-weight: 500; line-height: 1; letter-spacing: -0.02em; }
 .plan-price small { font-size: var(--body); font-weight: 400; letter-spacing: 0; color: var(--soft); }
 .plan .ticks { margin-top: 0; }
