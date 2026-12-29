@@ -59,12 +59,12 @@ based). Every post routes to a service and the Book a Session CTA.
 | 2026-12-09 | What a football warm-up should actually achieve | what-a-football-warm-up-should-actually-achieve | Skills & Drills | Senior Refinement |
 | 2026-12-16 | Reading the game: how to improve your football IQ | reading-the-game-football-iq | Senior Performance | Senior Refinement |
 | 2026-12-23 | Preseason vs off-season training: what's the difference? | preseason-vs-off-season-training-difference | Conditioning & Fitness | Off-Season Conditioning |
+| 2026-12-30 | How to choose the right football program for your child | how-to-choose-football-program-for-your-child | Junior Development | Junior Prep |
 
 ## Topic backlog (pick the top unstarted one each week)
 
 | # | Working title | Category | Target search intent | Routes to |
 |---|---------------|----------|----------------------|-----------|
-| 8 | How to Choose the Right Football Program for Your Child | Junior Development | "football coaching for kids melbourne" | Junior Prep |
 | 9 | Five Signs Your Football Training Isn't Working | Senior Performance | "why am i not improving at football" | Senior Refinement |
 | 10 | How to Set Goals for the Football Season Ahead | Junior Development | "football season goals young players" | Junior Prep |
 | 11 | The Role of Nutrition in Football Performance | Conditioning & Fitness | "football nutrition tips" | Off-Season Conditioning |
@@ -74,5 +74,11 @@ based). Every post routes to a service and the Book a Session CTA.
 | 15 | Why Consistency Beats Intensity in Youth Football Development | Junior Development | "youth football development tips melbourne" | Junior Prep |
 | 16 | Improving Your Throw-In: The Set Piece Most Players Ignore | Skills & Drills | "football throw-in technique" | Senior Refinement |
 | 17 | How to Read a Defensive Block and Find Space | Senior Performance | "how to beat a low block football" | Senior Refinement |
+| 18 | What Parents Should Expect From Junior Football Coaching in the First Month | Junior Development | football coaching for kids what to expect | Junior Prep |
+| 19 | How to Practise Football Alone Without a Wall or a Partner | Skills & Drills | football drills at home alone | Senior Refinement |
+| 20 | Recovery Between Matches: What Actually Helps Footballers Bounce Back | Conditioning & Fitness | football recovery tips | Off-Season Conditioning |
+| 21 | Why Your Weak Side Matters More Than Your Best Skill | Skills & Drills | improve weak foot football | Senior Refinement |
+| 22 | Body Shape on Receiving: The Small Change That Buys You Time | Senior Performance | football body shape receiving | Senior Refinement |
+| 23 | How to Return to Football Training After a Long Break | Injury & Recovery | return to football after break | Injury Return |
 
 Keep at least ~8 topics here. When it runs low, append a fresh batch before the next Wednesday.
